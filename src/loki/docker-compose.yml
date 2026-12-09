@@ -1,0 +1,97 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Grafana Loki image (grafana/loki on
+    # Docker Hub; the upstream production
+    # docker-compose.yaml in the grafana/loki repo
+    # runs this image with the same config file),
+    # version-pinned to 3.6.0 for amd64 and arm64
+    # (verified from the registry index), not
+    # latest. This is the AGPL-3.0 open-source Loki,
+    # not the separate Grafana Enterprise Logs
+    # product. A log aggregation system with a LogQL
+    # query API in one container. No external
+    # database or object storage is needed: the
+    # image's bundled local configuration
+    # (/etc/loki/local-config.yaml) uses filesystem
+    # storage with a TSDB index under /loki (chunks
+    # in /loki/chunks, rules in /loki/rules), which
+    # is the TOS data folder below, with an
+    # in-memory ring and replication factor 1.
+    image: grafana/loki:3.6.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder is Loki's data directory
+      # (/loki): log chunks, the TSDB index and
+      # ruler files live here. An empty folder is
+      # safe: first start creates what it needs
+      # (verified live). The configuration file
+      # (/etc/loki/local-config.yaml, baked into the
+      # image) is NOT under this mount, so it is
+      # left untouched and configuration changes
+      # made inside the container are not stored in
+      # the TOS data folder -- disclosed in the
+      # .lang, all 26 languages.
+      - /Volume1/DockerAppData/__APP_ID__/data:/loki
+    # HTTP API port only (3100 inside the
+    # container): log push, LogQL queries, /ready
+    # and /metrics are all served from this one
+    # port. Loki also opens a gRPC socket for
+    # clustering; it is not published here, so this
+    # is a single-node deployment. There is no
+    # built-in dashboard UI: send logs with a
+    # shipper such as Promtail or Alloy (or the
+    # push API) and explore them from Grafana or
+    # the query API -- disclosed in the .lang.
+    ports:
+      - "18189:3100"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # user: "0:0" is DELIBERATE, same shape as
+    # Prometheus / Alertmanager. The image runs as
+    # uid 10001 by design and its entrypoint is the
+    # loki binary itself -- there is no setup step
+    # that chowns /loki. A TOS data folder created
+    # root-owned would therefore make the storage
+    # unwritable and the container would fail on
+    # first boot. Running as root only affects file
+    # ownership inside the mounted data folder.
+    user: "0:0"
+    # The first flag repeats the image Cmd exactly
+    # (-config.file=/etc/loki/local-config.yaml,
+    # verified from the registry config blobs for
+    # both arches). The added flag is an
+    # upstream-documented package choice, disclosed
+    # in the .lang: -reporting.enabled=false turns
+    # off Loki's anonymous usage reporting to
+    # Grafana Labs, which the bundled configuration
+    # leaves enabled.
+    # The bundled configuration sets
+    # auth_enabled: false (single-tenant mode), so
+    # there is NO authentication: anyone who can
+    # reach this port can push and query logs over
+    # plain HTTP -- trusted LAN only, never expose
+    # it to the internet (see the .lang, disclosed
+    # in all 26 languages). No credential is
+    # packaged because the upstream server has none
+    # to set in this mode.
+    command:
+      - "-config.file=/etc/loki/local-config.yaml"
+      - "-reporting.enabled=false"
+    # No healthcheck: the image is distroless
+    # (gcr.io/distroless/static) and ships no shell,
+    # curl, wget or any other tool, and the loki
+    # binary has no probe mode (its flags start the
+    # server or print version/config), so there is
+    # no in-container command that could probe the
+    # /ready endpoint. Same shape as Gatus (#17).
+    # The service is verified by the live boot
+    # check instead (see
+    # research/terramaster-apps-107.md).
+
+x-app-meta:
+  web:
+    port: 18189
+    protocol: http

@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Grafana Loki TOS 7 Docker application.
+# File name MUST be: loki.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki 是运行在您的 TerraMaster NAS 单个容器中的日志聚合系统，带 LogQL 查询 API。基于官方 grafana/loki Docker Hub 容器镜像打包（AGPL-3.0）。日志块和 TSDB 索引保存在应用数据文件夹的本地文件系统中，无需外部数据库或对象存储。需要 Promtail 或 Alloy 等日志采集器（或推送 API）发送日志，并通过 Grafana 或查询 API 查看；没有内置仪表盘界面。匿名使用统计已禁用。它没有身份验证（单租户模式）：任何能访问它的人都可以推送和查询日志。它使用明文 HTTP，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 41 MB。"
+
+[zh-hk]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki 是運行在您的 TerraMaster NAS 單個容器中的日誌聚合系統，帶 LogQL 查詢 API。基於官方 grafana/loki Docker Hub 容器映像打包（AGPL-3.0）。日誌區塊和 TSDB 索引儲存在應用程式資料夾的本機檔案系統中，無需外部資料庫或物件儲存。需要 Promtail 或 Alloy 等日誌採集器（或推送 API）傳送日誌，並透過 Grafana 或查詢 API 查看；沒有內置儀表板介面。匿名使用統計已停用。它沒有身分驗證（單租戶模式）：任何能存取它的人都可以推送和查詢日誌。它使用明文 HTTP，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 41 MB。"
+
+[en-us]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki is a log aggregation system with a LogQL query API, in a single container on your TerraMaster NAS. Packaged from the official grafana/loki Docker Hub container image (AGPL-3.0). Log chunks and the TSDB index are stored in the app data folder on the local filesystem; no external database or object storage is needed. A log shipper such as Promtail or Alloy (or the push API) is needed to send logs in, and Grafana or the query API to explore them; there is no built-in dashboard UI. Anonymous usage reporting is disabled. It has no authentication (single-tenant mode): anyone who can reach it can push and query logs. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 41 MB."
+
+[ko-kr]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki는 TerraMaster NAS의 단일 컨테이너에서 실행되는 LogQL 쿼리 API를 갖춘 로그 집계 시스템입니다. 공식 grafana/loki Docker Hub 컨테이너 이미지(AGPL-3.0)를 기반으로 패키징되었습니다. 로그 청크와 TSDB 인덱스는 로컬 파일시스템의 앱 데이터 폴더에 저장되며 외부 데이터베이스나 오브젝트 스토리지가 필요 없습니다. 로그를 보내려면 Promtail이나 Alloy 같은 로그 수집기(또는 푸시 API)가 필요하고, 조회하려면 Grafana나 쿼리 API가 필요합니다. 내장 대시보드 UI는 없습니다. 익명 사용 통계는 비활성화되어 있습니다. 인증이 없습니다(단일 테넌트 모드): 접근할 수 있는 누구나 로그를 푸시하고 쿼리할 수 있습니다. 평문 HTTP를 사용하므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드 약 41 MB."
+
+[ja-jp]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki は、TerraMaster NAS 上の単一コンテナで動作する、LogQL クエリ API を備えたログ集約システムです。公式 grafana/loki Docker Hub コンテナイメージ（AGPL-3.0）からパッケージングされています。ログチャンクと TSDB インデックスはローカルファイルシステム上のアプリのデータフォルダに保存され、外部データベースやオブジェクトストレージは不要です。ログの投入には Promtail や Alloy などのシッパー（または push API）が、閲覧には Grafana またはクエリ API が必要で、内蔵のダッシュボード UI はありません。匿名の利用統計送信は無効化されています。認証はありません（シングルテナントモード）。到達できる人は誰でもログの投入と検索ができます。平文 HTTP のため、信頼できる LAN でのみ使用し、インターネットには決して公開しないでください。初回ダウンロードは約 41 MB です。"
+
+[de-de]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki ist ein System zur Log-Aggregation mit LogQL-Abfrage-API, in einem einzigen Container auf Ihrem TerraMaster NAS. Paketiert aus dem offiziellen grafana/loki Docker-Hub-Container-Image (AGPL-3.0). Log-Chunks und der TSDB-Index werden im App-Datenordner auf dem lokalen Dateisystem gespeichert; keine externe Datenbank oder Objektspeicher nötig. Zum Senden von Logs ist ein Shipper wie Promtail oder Alloy (oder die Push-API) nötig, zum Ansehen Grafana oder die Abfrage-API; es gibt keine eingebaute Dashboard-Oberfläche. Anonyme Nutzungsstatistiken sind deaktiviert. Es gibt keine Authentifizierung (Single-Tenant-Modus): Jeder, der es erreichen kann, kann Logs senden und abfragen. Es nutzt unverschlüsseltes HTTP, verwenden Sie es daher nur in einem vertrauenswürdigen LAN und stellen Sie es niemals ins Internet. Erster Download ca. 41 MB."
+
+[fr-fr]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki est un système d'agrégation de journaux avec API de requête LogQL, dans un seul conteneur sur votre NAS TerraMaster. Empaqueté à partir de l'image de conteneur officielle grafana/loki de Docker Hub (AGPL-3.0). Les fragments de journaux et l'index TSDB sont stockés dans le dossier de données de l'application sur le système de fichiers local ; aucune base de données externe ni stockage objet n'est requis. Un collecteur comme Promtail ou Alloy (ou l'API push) est nécessaire pour envoyer les journaux, et Grafana ou l'API de requête pour les explorer ; il n'y a pas d'interface de tableau de bord intégrée. Les statistiques d'utilisation anonymes sont désactivées. Il n'y a aucune authentification (mode mono-locataire) : quiconque peut l'atteindre peut envoyer et interroger des journaux. Il utilise HTTP en clair, utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez jamais à Internet. Premier téléchargement d'environ 41 Mo."
+
+[it-it]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki è un sistema di aggregazione dei log con API di query LogQL, in un singolo container sul tuo NAS TerraMaster. Pacchettizzato dall'immagine container ufficiale grafana/loki di Docker Hub (AGPL-3.0). Chunk dei log e indice TSDB sono salvati nella cartella dati dell'app sul filesystem locale; non serve alcun database esterno né storage a oggetti. Per inviare i log serve un shipper come Promtail o Alloy (o l'API push) e per esplorarli Grafana o l'API di query; non c'è un'interfaccia dashboard integrata. Le statistiche d'uso anonime sono disattivate. Non ha autenticazione (modalità single-tenant): chiunque possa raggiungerlo può inviare e interrogare log. Usa HTTP in chiaro, quindi usalo solo su una LAN fidata e non esporlo mai a Internet. Primo download circa 41 MB."
+
+[es-es]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki es un sistema de agregación de registros con API de consultas LogQL, en un único contenedor en su NAS TerraMaster. Empaquetado desde la imagen de contenedor oficial grafana/loki de Docker Hub (AGPL-3.0). Los fragmentos de registros y el índice TSDB se guardan en la carpeta de datos de la aplicación en el sistema de archivos local; no se necesita ninguna base de datos externa ni almacenamiento de objetos. Se necesita un recolector como Promtail o Alloy (o la API push) para enviar registros, y Grafana o la API de consultas para explorarlos; no hay panel integrado. Las estadísticas de uso anónimas están desactivadas. No tiene autenticación (modo de un solo inquilino): cualquiera que pueda acceder puede enviar y consultar registros. Usa HTTP sin cifrar, así que úselo solo en una LAN de confianza y nunca lo exponga a Internet. Primera descarga de unos 41 MB."
+
+[hu-hu]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "A Grafana Loki naplóaggregáló rendszer LogQL lekérdezési API-val, egyetlen konténerben a TerraMaster NAS-on. A hivatalos grafana/loki Docker Hub konténerképből csomagolva (AGPL-3.0). A naplódarabok és a TSDB index a helyi fájlrendszeren, az alkalmazás adatkönyvtárában tárolódnak; nincs szükség külső adatbázisra vagy objektumtárolóra. A naplók küldéséhez Promtail vagy Alloy gyűjtő (vagy a push API), megtekintésükhöz Grafana vagy a lekérdezési API szükséges; nincs beépített irányítópult. A névtelen használati statisztika ki van kapcsolva. Nincs hitelesítés (egybérlős mód): bárki, aki eléri, naplókat küldhet és kérdezhet le. Titkosítatlan HTTP-t használ, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés kb. 41 MB."
+
+[pl-pl]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki to system agregacji logów z API zapytań LogQL, w jednym kontenerze na Twoim NAS TerraMaster. Spakowano z oficjalnego obrazu kontenera grafana/loki z Docker Hub (AGPL-3.0). Fragmenty logów i indeks TSDB są przechowywane w folderze danych aplikacji w lokalnym systemie plików; nie jest potrzebna zewnętrzna baza danych ani magazyn obiektów. Do wysyłania logów potrzebny jest kolektor, taki jak Promtail lub Alloy (albo API push), a do ich przeglądania Grafana lub API zapytań; nie ma wbudowanego panelu. Anonimowe statystyki użycia są wyłączone. Nie ma uwierzytelniania (tryb jednego najemcy): każdy, kto może się połączyć, może wysyłać i przeszukiwać logi. Używa nieszyfrowanego HTTP, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Pierwsze pobranie ok. 41 MB."
+
+[tr-tr]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan, LogQL sorgu API'sine sahip bir günlük toplama sistemidir. Resmi grafana/loki Docker Hub kapsayıcı görüntüsünden paketlenmiştir (AGPL-3.0). Günlük parçaları ve TSDB dizini, yerel dosya sistemindeki uygulama veri klasöründe saklanır; harici veritabanı veya nesne depolama gerekmez. Günlük göndermek için Promtail veya Alloy gibi bir toplayıcı (veya push API'si), incelemek için Grafana veya sorgu API'si gerekir; yerleşik gösterge paneli yoktur. Anonim kullanım istatistikleri devre dışıdır. Kimlik doğrulama yoktur (tek kiracılı mod): erişebilen herkes günlük gönderebilir ve sorgulayabilir. Şifresiz HTTP kullanır, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 41 MB."
+
+[ru-ru]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki — система агрегации логов с API запросов LogQL в одном контейнере на вашем NAS TerraMaster. Упаковано из официального образа контейнера grafana/loki с Docker Hub (AGPL-3.0). Чанки логов и индекс TSDB хранятся в папке данных приложения на локальной файловой системе; внешняя база данных или объектное хранилище не нужны. Для отправки логов нужен сборщик, например Promtail или Alloy (или push API), а для просмотра — Grafana или API запросов; встроенной панели нет. Анонимная статистика использования отключена. Аутентификации нет (режим одного арендатора): любой, кто может подключиться, может отправлять и запрашивать логи. Используется незашифрованный HTTP, поэтому используйте только в доверенной локальной сети и никогда не открывайте доступ из интернета. Первая загрузка около 41 МБ."
+
+[pt-pt]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "O Grafana Loki é um sistema de agregação de registos com API de consultas LogQL, num único contentor no seu NAS TerraMaster. Empacotado a partir da imagem de contentor oficial grafana/loki do Docker Hub (AGPL-3.0). Os fragmentos de registos e o índice TSDB são guardados na pasta de dados da aplicação no sistema de ficheiros local; não é necessária base de dados externa nem armazenamento de objetos. É necessário um coletor como Promtail ou Alloy (ou a API push) para enviar registos e o Grafana ou a API de consultas para os explorar; não há painel integrado. As estatísticas de utilização anónimas estão desativadas. Não tem autenticação (modo de inquilino único): qualquer pessoa que o alcance pode enviar e consultar registos. Usa HTTP sem encriptação, por isso utilize-o apenas numa LAN de confiança e nunca o exponha à Internet. Primeira transferência de cerca de 41 MB."
+
+[cs-cz]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki je systém pro agregaci logů s dotazovacím API LogQL v jednom kontejneru na vašem NAS TerraMaster. Zabalené z oficiálního obrazu kontejneru grafana/loki z Docker Hubu (AGPL-3.0). Části logů a index TSDB se ukládají do datové složky aplikace na místním systému souborů; není potřeba externí databáze ani objektové úložiště. K odesílání logů je potřeba sběrač, například Promtail nebo Alloy (nebo push API), a k jejich prohlížení Grafana nebo dotazovací API; vestavěný panel chybí. Anonymní statistiky používání jsou vypnuté. Nemá ověřování (režim jednoho nájemce): kdokoli, kdo se připojí, může logy odesílat a dotazovat. Používá nešifrované HTTP, proto jej používejte pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. První stažení asi 41 MB."
+
+[da-dk]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki er et system til logaggregering med LogQL-forespørgsels-API i en enkelt container på din TerraMaster NAS. Pakket fra det officielle grafana/loki Docker Hub-containerimage (AGPL-3.0). Logstykker og TSDB-indekset gemmes i appens datamappe på det lokale filsystem; der er ikke brug for ekstern database eller objektlager. En indsamler som Promtail eller Alloy (eller push-API'en) er nødvendig for at sende logs, og Grafana eller forespørgsels-API'en for at udforske dem; der er intet indbygget dashboard. Anonym brugsstatistik er slået fra. Der er ingen godkendelse (single-tenant-tilstand): enhver, der kan nå den, kan sende og forespørge logs. Den bruger ukrypteret HTTP, så brug den kun på et betroet LAN, og udsæt den aldrig for internettet. Første download ca. 41 MB."
+
+[nl-nl]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki is een systeem voor logaggregatie met een LogQL-query-API, in één container op uw TerraMaster NAS. Verpakt vanuit de officiële grafana/loki Docker Hub-containerimage (AGPL-3.0). Logfragmenten en de TSDB-index worden opgeslagen in de app-datamap op het lokale bestandssysteem; geen externe database of objectopslag nodig. Een verzamelaar zoals Promtail of Alloy (of de push-API) is nodig om logs te versturen, en Grafana of de query-API om ze te bekijken; er is geen ingebouwd dashboard. Anonieme gebruiksstatistieken zijn uitgeschakeld. Er is geen authenticatie (single-tenant-modus): iedereen die het kan bereiken, kan logs versturen en opvragen. Het gebruikt onversleuteld HTTP, gebruik het dus alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ongeveer 41 MB."
+
+[nb-no]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki er et system for loggaggregering med LogQL-spørrings-API i én container på din TerraMaster NAS. Pakket fra det offisielle grafana/loki Docker Hub-containerbildet (AGPL-3.0). Loggbiter og TSDB-indeksen lagres i appens datamappe på det lokale filsystemet; ingen ekstern database eller objektlagring er nødvendig. En innsamler som Promtail eller Alloy (eller push-API-et) trengs for å sende logger, og Grafana eller spørrings-API-et for å utforske dem; det finnes ikke noe innebygd dashbord. Anonym bruksstatistikk er slått av. Det er ingen autentisering (single-tenant-modus): alle som kan nå den, kan sende og spørre logger. Den bruker ukryptert HTTP, så bruk den kun på et pålitelig LAN og eksponer den aldri for internett. Første nedlasting ca. 41 MB."
+
+[sv-se]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki är ett system för loggaggregering med LogQL-fråge-API i en enda container på din TerraMaster NAS. Paketerat från den officiella grafana/loki Docker Hub-containerbilden (AGPL-3.0). Loggbitar och TSDB-indexet lagras i appens datamapp på det lokala filsystemet; ingen extern databas eller objektlagring behövs. En insamlare som Promtail eller Alloy (eller push-API:t) behövs för att skicka loggar, och Grafana eller fråge-API:t för att utforska dem; det finns ingen inbyggd instrumentpanel. Anonym användningsstatistik är avstängd. Det finns ingen autentisering (single-tenant-läge): alla som kan nå den kan skicka och fråga loggar. Den använder okrypterad HTTP, så använd den endast på ett betrott LAN och exponera den aldrig mot internet. Första nedladdning ca 41 MB."
+
+[el-gr]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Το Grafana Loki είναι σύστημα συγκέντρωσης αρχείων καταγραφής με API ερωτημάτων LogQL, σε ένα κοντέινερ στο NAS TerraMaster σας. Συσκευασμένο από την επίσημη εικόνα κοντέινερ grafana/loki του Docker Hub (AGPL-3.0). Τα τμήματα καταγραφής και το ευρετήριο TSDB αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής στο τοπικό σύστημα αρχείων· δεν χρειάζεται εξωτερική βάση δεδομένων ή αποθήκευση αντικειμένων. Χρειάζεται συλλέκτης όπως Promtail ή Alloy (ή το push API) για αποστολή καταγραφών και Grafana ή το API ερωτημάτων για εξερεύνηση· δεν υπάρχει ενσωματωμένος πίνακας. Τα ανώνυμα στατιστικά χρήσης είναι απενεργοποιημένα. Δεν υπάρχει έλεγχος ταυτότητας (λειτουργία ενός μισθωτή): όποιος μπορεί να το φτάσει μπορεί να στείλει και να αναζητήσει καταγραφές. Χρησιμοποιεί απλό HTTP, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 41 MB."
+
+[ro-ro]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki este un sistem de agregare a jurnalelor cu API de interogare LogQL, într-un singur container pe NAS-ul dvs. TerraMaster. Ambalat din imaginea oficială de container grafana/loki de pe Docker Hub (AGPL-3.0). Fragmentele de jurnal și indexul TSDB sunt stocate în folderul de date al aplicației, pe sistemul de fișiere local; nu este necesară o bază de date externă sau stocare de obiecte. Este nevoie de un colector precum Promtail sau Alloy (sau API-ul push) pentru a trimite jurnale și de Grafana sau API-ul de interogare pentru a le explora; nu există panou încorporat. Statisticile anonime de utilizare sunt dezactivate. Nu are autentificare (mod cu un singur chiriaș): oricine îl poate accesa poate trimite și interoga jurnale. Folosește HTTP necriptat, așa că folosiți-l doar într-o rețea LAN de încredere și nu îl expuneți niciodată la internet. Prima descărcare circa 41 MB."
+
+[th-th]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki เป็นระบบรวมบันทึกพร้อม API สืบค้น LogQL ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ บรรจุจากอิมเมจคอนเทนเนอร์ grafana/loki อย่างเป็นทางการบน Docker Hub (AGPL-3.0) ชิ้นส่วนบันทึกและดัชนี TSDB ถูกเก็บไว้ในโฟลเดอร์ข้อมูลแอปบนระบบไฟล์ภายใน ไม่ต้องใช้ฐานข้อมูลภายนอกหรือที่เก็บอ็อบเจกต์ ต้องใช้ตัวรวบรวมเช่น Promtail หรือ Alloy (หรือ push API) เพื่อส่งบันทึก และ Grafana หรือ API สืบค้นเพื่อสำรวจ ไม่มีแดชบอร์ดในตัว สถิติการใช้งานแบบไม่ระบุตัวตนถูกปิดใช้งาน ไม่มีการยืนยันตัวตน (โหมดผู้เช่ารายเดียว): ใครก็ตามที่เข้าถึงได้สามารถส่งและสืบค้นบันทึกได้ ใช้ HTTP แบบไม่เข้ารหัส จึงใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 41 MB"
+
+[vi-vn]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki là hệ thống tổng hợp nhật ký với API truy vấn LogQL, trong một vùng chứa duy nhất trên NAS TerraMaster của bạn. Đóng gói từ hình ảnh vùng chứa grafana/loki chính thức trên Docker Hub (AGPL-3.0). Các đoạn nhật ký và chỉ mục TSDB được lưu trong thư mục dữ liệu ứng dụng trên hệ thống tệp cục bộ; không cần cơ sở dữ liệu bên ngoài hay lưu trữ đối tượng. Cần bộ thu thập như Promtail hoặc Alloy (hoặc API push) để gửi nhật ký, và Grafana hoặc API truy vấn để khám phá; không có bảng điều khiển tích hợp. Thống kê sử dụng ẩn danh đã bị tắt. Không có xác thực (chế độ một người thuê): bất kỳ ai truy cập được đều có thể gửi và truy vấn nhật ký. Nó dùng HTTP không mã hóa, vì vậy chỉ dùng trên LAN đáng tin cậy và không bao giờ phơi bày ra internet. Tải xuống lần đầu khoảng 41 MB."
+
+[id-id]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki adalah sistem agregasi log dengan API kueri LogQL, dalam satu kontainer di NAS TerraMaster Anda. Dikemas dari image kontainer resmi grafana/loki di Docker Hub (AGPL-3.0). Potongan log dan indeks TSDB disimpan di folder data aplikasi pada sistem berkas lokal; tidak perlu basis data eksternal atau penyimpanan objek. Pengumpul seperti Promtail atau Alloy (atau API push) diperlukan untuk mengirim log, dan Grafana atau API kueri untuk menjelajahinya; tidak ada dasbor bawaan. Statistik penggunaan anonim dinonaktifkan. Tidak ada autentikasi (mode penyewa tunggal): siapa pun yang dapat menjangkaunya dapat mengirim dan mengueri log. Menggunakan HTTP tanpa enkripsi, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 41 MB."
+
+[ar-sa]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki هو نظام لتجميع السجلات مع واجهة استعلام LogQL، في حاوية واحدة على جهاز TerraMaster NAS الخاص بك. مُعبأ من صورة الحاوية الرسمية grafana/loki على Docker Hub (AGPL-3.0). تُحفظ أجزاء السجلات وفهرس TSDB في مجلد بيانات التطبيق على نظام الملفات المحلي؛ لا حاجة إلى قاعدة بيانات خارجية أو تخزين كائنات. يلزم مجمّع مثل Promtail أو Alloy (أو واجهة push) لإرسال السجلات، وGrafana أو واجهة الاستعلام لاستكشافها؛ لا توجد لوحة تحكم مدمجة. إحصاءات الاستخدام المجهولة معطلة. لا توجد مصادقة (وضع مستأجر واحد): يمكن لأي شخص يصل إليه إرسال السجلات والاستعلام عنها. يستخدم HTTP غير مشفر، لذا استخدمه فقط على شبكة محلية موثوقة ولا تعرضه أبدا للإنترنت. التنزيل الأول حوالي 41 MB."
+
+[he-il]
+name = "Grafana Loki"
+auth = "__PUBLISHER__"
+descript = "Grafana Loki היא מערכת לצבירת יומנים עם API שאילתות LogQL, במיכל אחד ב-NAS TerraMaster שלך. ארוז מתמונת המיכל הרשמית grafana/loki ב-Docker Hub (AGPL-3.0). מקטעי היומן ואינדקס ה-TSDB נשמרים בתיקיית נתוני האפליקציה במערכת הקבצים המקומית; אין צורך במסד נתונים חיצוני או באחסון אובייקטים. נדרש אוסף כמו Promtail או Alloy (או push API) לשליחת יומנים, ו-Grafana או API השאילתות לחקירתם; אין לוח מחוונים מובנה. סטטיסטיקות שימוש אנונימיות מושבתות. אין אימות (מצב דייר יחיד): כל מי שיכול להגיע אליה יכול לשלוח ולשאול יומנים. היא משתמשת ב-HTTP לא מוצפן, לכן השתמש בה רק ברשת LAN מהימנה ולעולם אל תחשוף אותה לאינטרנט. הורדה ראשונה כ-41 MB."
