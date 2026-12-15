@@ -22,18 +22,18 @@ services:
     image: grafana/loki:3.6.0
     container_name: __APP_ID__
     restart: unless-stopped
+    # The TOS data folder is Loki's data directory
+    # (/loki): log chunks, the TSDB index and
+    # ruler files live here. An empty folder is
+    # safe: first start creates what it needs
+    # (verified live). The configuration file
+    # (/etc/loki/local-config.yaml, baked into the
+    # image) is NOT under this mount, so it is
+    # left untouched and configuration changes
+    # made inside the container are not stored in
+    # the TOS data folder -- disclosed in the
+    # .lang, all 26 languages.
     volumes:
-      # The TOS data folder is Loki's data directory
-      # (/loki): log chunks, the TSDB index and
-      # ruler files live here. An empty folder is
-      # safe: first start creates what it needs
-      # (verified live). The configuration file
-      # (/etc/loki/local-config.yaml, baked into the
-      # image) is NOT under this mount, so it is
-      # left untouched and configuration changes
-      # made inside the container are not stored in
-      # the TOS data folder -- disclosed in the
-      # .lang, all 26 languages.
       - /Volume1/DockerAppData/__APP_ID__/data:/loki
     # HTTP API port only (3100 inside the
     # container): log push, LogQL queries, /ready
@@ -49,16 +49,13 @@ services:
       - "18189:3100"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # user: "0:0" is DELIBERATE, same shape as
-    # Prometheus / Alertmanager. The image runs as
-    # uid 10001 by design and its entrypoint is the
-    # loki binary itself -- there is no setup step
-    # that chowns /loki. A TOS data folder created
-    # root-owned would therefore make the storage
-    # unwritable and the container would fail on
-    # first boot. Running as root only affects file
-    # ownership inside the mounted data folder.
-    user: "0:0"
+    # V1 fix 2026-12-14: the image runs as uid 10001
+    # by design and its entrypoint is the loki binary
+    # itself -- there is no setup step that chowns
+    # /loki. The TOS installer chowns the data folder
+    # to this user, so the storage stays writable
+    # without root.
+    user: "10001:10001"
     # The first flag repeats the image Cmd exactly
     # (-config.file=/etc/loki/local-config.yaml,
     # verified from the registry config blobs for
